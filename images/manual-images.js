@@ -4,6 +4,7 @@ const groups = [
   {
     "section": "prepare",
     "heading": "Worldsプロジェクトを作成",
+    "steps": [1, 2, 3, 4, 5, 5],
     "items": [
       {
         "file": "p01-01.png",
@@ -39,10 +40,11 @@ const groups = [
       },
       {
         "file": "p02-02b.png",
+        "clickTarget": true,
         "width": 459,
         "height": 99,
-        "title": "作成ボタン",
-        "caption": "保存先を確認したら［Create Project］。",
+        "title": "Create Project ボタン",
+        "caption": "VCCの画面で、手のマークが指す［Create Project］をクリックします。",
         "note": ""
       },
       {
@@ -472,20 +474,54 @@ const groups = [
 ];
 const style = document.createElement('style');
 style.textContent = ".manual-figures{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:14px;margin:24px 0 34px}.manual-figures figure{margin:0;padding:12px;border:1px solid var(--line);border-radius:8px;background:#161b22}.manual-figures figure.wide{grid-column:1/-1}.manual-figures img{display:block;width:auto;max-width:100%;height:auto;margin:auto;border-radius:4px}.manual-figures figcaption{margin-top:10px;font-size:14px;color:var(--muted);line-height:1.6}.manual-figures strong{display:block;color:var(--text);margin-bottom:3px}.manual-figures .figure-note{display:block;color:var(--accent);margin-top:5px;font-size:12px}.manual-back{color:var(--accent);font-size:13px}.manual-figures figure a:focus-visible{outline:2px solid var(--accent)}";
+style.textContent += `
+.manual-step-image{margin:10px 0 26px;max-width:580px;line-height:1.55}
+.manual-step-image a{display:block;position:relative;width:fit-content;max-width:100%}
+.manual-step-image a:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.manual-step-image img{display:block;max-width:100%;height:auto;border-radius:5px}
+.manual-step-image figcaption{margin-top:6px;font-size:14px;color:var(--muted)}
+.manual-step-image .click-hand{position:absolute;left:60%;top:43%;width:13%;height:auto;pointer-events:none;filter:drop-shadow(0 1px 2px #0006)}
+`;
 document.head.append(style);
+
+// The hand is positioned relative to the original Create Project screenshot.
+function addClickHand(link) {
+ const icon = document.createElementNS('http://www.w3.org/2000/svg','svg');
+ icon.setAttribute('class','click-hand');
+ icon.setAttribute('aria-hidden','true');
+ icon.setAttribute('viewBox','0 0 60 56');
+ icon.innerHTML = '<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">' +
+  '<path d="M12 3l2 6M4 13l5 2M4 25l5-3M23 4l-2 5M31 12l-5 3" fill="none" stroke="#ffdd76"/>' +
+  '<path d="M27 35L14 19c-3-5 3-9 7-5l10 12c-1-5 4-7 7-4 0-4 5-5 8-2 2-3 6-2 8 2 5 9 2 16 2 20L40 54c-7-5-15-6-20-12-4-5 0-9 7-7Z" fill="white" stroke="#17202a"/>' +
+  '</g>';
+ link.append(icon);
+}
 const header=document.querySelector('header .inner');
 if(header){const home=document.createElement('a');home.href='/';home.className='manual-back';home.textContent='製品一覧';home.setAttribute('aria-label','THORA DESIGN / Hetare-Ya 製品マニュアル一覧へ戻る');header.insertBefore(home,header.querySelector('.search'))}
 for (const group of groups) {
  const section=document.getElementById(group.section); if(!section)continue;
- let before=null;
- if(group.heading){const h=[...section.querySelectorAll('h2')].find(v=>v.textContent.trim()===group.heading);if(!h)continue;let n=h.nextElementSibling;while(n&&n.tagName!=='H2')n=n.nextElementSibling;before=n;}
+ let before=null, steps=null;
+ if(group.heading){const h=[...section.querySelectorAll('h2')].find(v=>v.textContent.trim()===group.heading);if(!h)continue;let n=h.nextElementSibling;
+ if(group.steps && n?.tagName==='OL' && group.steps.length===group.items.length &&
+    group.steps.every(step=>n.children[step-1])) steps=n.children;
+ while(n&&n.tagName!=='H2')n=n.nextElementSibling;before=n;}
  const panel=document.createElement('div');panel.className='manual-figures';panel.setAttribute('aria-label','操作画面の参考図');
- for(const item of group.items){
+ for(const [index,item] of group.items.entries()){
   const fig=document.createElement('figure');if(item.width>=800)fig.className='wide';
   const link=document.createElement('a');link.href='images/'+item.file;link.target='_blank';link.rel='noopener';link.setAttribute('aria-label',item.title+'（別タブで拡大）');
   const im=document.createElement('img');im.src=link.href;im.width=item.width;im.height=item.height;im.loading='lazy';im.decoding='async';im.alt=item.title;link.append(im);fig.append(link);
-  const cap=document.createElement('figcaption');const title=document.createElement('strong');title.textContent=item.title;cap.append(title,document.createTextNode(item.caption));if(item.note){const span=document.createElement('span');span.className='figure-note';span.textContent=item.note;cap.append(span)}fig.append(cap);panel.append(fig)
- }section.insertBefore(panel,before)
+  if(item.clickTarget) addClickHand(link);
+  const cap=document.createElement('figcaption');
+  if(steps){
+   fig.className='manual-step-image';
+   cap.textContent=item.caption;
+   fig.append(cap);
+   steps[group.steps[index]-1].append(fig);
+   continue;
+  }
+  const title=document.createElement('strong');title.textContent=item.title;cap.append(title,document.createTextNode(item.caption));if(item.note){const span=document.createElement('span');span.className='figure-note';span.textContent=item.note;cap.append(span)}fig.append(cap);panel.append(fig)
+ }
+ if(!steps) section.insertBefore(panel,before)
 }
 const notice=document.querySelector('#welcome .note');if(notice){notice.replaceChildren();const s=document.createElement('strong');s.textContent='このページについて';notice.append(s,document.createElement('br'),document.createTextNode('PDF改訂3版を基にしたWeb版です。操作画面をクリックすると拡大できます。配布ファイルの最終構成は確認後に更新します。開発中の試験用シェーダーは必須手順に含めていません。'))}
 })();
