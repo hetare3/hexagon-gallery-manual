@@ -35,7 +35,7 @@ const groups = [
         "width": 1597,
         "height": 985,
         "title": "Create Project ボタン",
-        "caption": "赤枠［Create Project］をクリックします。",
+        "caption": "",
         "note": ""
       },
       {
