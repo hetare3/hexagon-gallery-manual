@@ -192,7 +192,7 @@ const groups = [
   },
   {
     "section": "photos",
-    "heading": "縦型に切り替える（内周A）",
+    "heading": "縦型に切り替える",
     "items": [
       {
         "file": "p10-01.png",
@@ -203,19 +203,11 @@ const groups = [
         "note": ""
       },
       {
-        "file": "p10-02.png",
-        "width": 2048,
-        "height": 928,
-        "title": "横型の選択",
-        "caption": "内周Aの横型をHierarchyで選んだ状態。",
-        "note": ""
-      },
-      {
         "file": "p10-03.png",
         "width": 410,
         "height": 87,
         "title": "横型の有効チェック",
-        "caption": "Photo_inner_A_yokoの左上のチェックを外す。写真は操作前。",
+        "caption": "yokoの左上のチェックを外します（画像は内周Aの例）。",
         "note": "横型を非表示にする前の状態です。チェックを外します。"
       },
       {
@@ -231,7 +223,7 @@ const groups = [
         "width": 361,
         "height": 72,
         "title": "縦型の有効チェック",
-        "caption": "Photo_inner_A_tateの左上のチェックを入れる。",
+        "caption": "tateの左上のチェックを入れます（画像は内周Aの例）。",
         "note": ""
       }
     ]
