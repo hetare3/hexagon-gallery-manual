@@ -138,9 +138,9 @@ const groups = [
     "heading": "写真のインポート設定",
     "items": [
       {
-  "file": "photo-properties-click-hetare-ya.svg",
-  "width": 377,
-  "height": 635,
+  "file": "photo-properties-click-v2.svg",
+  "width": 650,
+  "height": 585,
   "title": "写真のProperties",
   "caption": "",
   "note": "",
