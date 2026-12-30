@@ -96,7 +96,7 @@ const groups = [
   },
   {
     "section": "import",
-    "heading": "Unity Packageをインポート",
+    "heading": "Hexagon_GalleryVer2.0.unitypackageをインポート",
     "items": [
       {
         "file": "p04-01.png",
