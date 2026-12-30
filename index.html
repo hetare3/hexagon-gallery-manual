@@ -97,8 +97,8 @@
 #floorplan figure.manual-step-image:has(>a[href$="unity-photo-hierarchy.svg"])::before{content:"";display:block;grid-column:2;grid-row:1;width:100%;max-width:340px;aspect-ratio:275/130;justify-self:center;border-radius:4px;background:url("images/unity-photo-hierarchy.svg") no-repeat 48.1928% 56.2914%;background-size:220.7273% auto}
 @media(max-width:520px){#floorplan figure.manual-step-image:has(>a[href$="unity-photo-hierarchy.svg"]){grid-template-columns:minmax(0,1fr)}#floorplan figure.manual-step-image:has(>a[href$="unity-photo-hierarchy.svg"])>a{width:74%}#floorplan figure.manual-step-image:has(>a[href$="unity-photo-hierarchy.svg"])::before{grid-column:1;grid-row:2;justify-self:start;max-width:300px}}
 
-.floorplan-intro{display:block}
-.floorplan-intro-copy{min-width:0}.floorplan-intro-image{margin:12px 0 16px;min-width:0;width:min(420px,100%);max-width:100%}.floorplan-intro-image a,.floorplan-intro-image img{display:block;width:100%;height:auto;max-width:100%;border-radius:7px}
+.floorplan-intro{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:16px;align-items:start}
+.floorplan-intro-copy{min-width:0}.floorplan-intro-image{margin:0;min-width:0;max-width:100%}.floorplan-intro-image a,.floorplan-intro-image img{display:block;width:100%;height:auto;max-width:100%;border-radius:7px}
 @media(max-width:620px){.floorplan-intro{grid-template-columns:minmax(0,1fr)}.floorplan-intro-image{max-width:420px;margin:0 0 10px}}
 #floorplan a[href$="unity-photo-hierarchy-lines.svg"]{display:block;width:100%;max-width:100%;margin:0}#floorplan a[href$="unity-photo-hierarchy-lines.svg"] img{display:block;width:100%;height:auto;margin:0}
 #floorplan .floorplan-intro-image a[href$="unity-photo-hierarchy.svg"]{width:100%;max-width:100%}#floorplan .gallery-location-overview{max-width:100%}#floorplan .gallery-location-overview a{display:block;width:100%;max-width:100%}#floorplan .gallery-location-overview img{display:block;width:100%;height:auto}
