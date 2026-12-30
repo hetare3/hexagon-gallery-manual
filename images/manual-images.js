@@ -134,39 +134,6 @@ const groups = [
     ]
   },
   {
-    "section": "floorplan",
-    "heading": "各エリアについて",
-    "items": [
-      {
-        "file": "p05-01.png",
-        "width": 2048,
-        "height": 1485,
-        "title": "外周の作品順",
-        "caption": "",
-        "note": "",
-        "hideCaption": true
-      },
-      {
-  "file": "inneroutside-guide.svg",
-  "width": 2048,
-  "height": 1421,
-  "title": "内周の外側",
-  "caption": "",
-  "note": "",
-  "hideCaption": true
-},
-      {
-  "file": "inner-guide.svg",
-  "width": 2048,
-  "height": 1409,
-  "title": "内周",
-  "caption": "",
-  "note": "",
-  "hideCaption": true
-}
-    ]
-  },
-  {
     "section": "photos",
     "heading": "写真の設定をする",
     "items": [
