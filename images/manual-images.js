@@ -203,6 +203,15 @@ const groups = [
   "note": "",
   "hideCaption": true
 },
+{
+  "file": "material-inspector-click.svg",
+  "width": 848,
+  "height": 1522,
+  "title": "Materials欄のPhoto_A_yoko",
+  "caption": "",
+  "note": "",
+  "hideCaption": true
+},
       {
         "file": "p08-02.png",
         "width": 950,
