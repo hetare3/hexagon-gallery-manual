@@ -293,9 +293,9 @@ const groups = [
     "heading": "光や影が粗い",
     "items": [
       {
-        "file": "p16-02.png",
-        "width": 889,
-        "height": 302,
+        "file": "faq-lightmap-settings-20261231.svg",
+        "width": 430,
+        "height": 765,
         "title": "ライトマップの解像度",
         "caption": "",
         "note": ""
