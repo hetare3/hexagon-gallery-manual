@@ -107,6 +107,14 @@ const groups = [
         "note": ""
       },
       {
+        "file": "unity-thora-design-folder.png",
+        "width": 2048,
+        "height": 1106,
+        "title": "THORA DESIGNフォルダー",
+        "caption": "Project内の［THORA DESIGN］フォルダーをダブルクリックして開きます。",
+        "note": ""
+      },
+      {
         "file": "p04-02.png",
         "width": 1863,
         "height": 1529,
