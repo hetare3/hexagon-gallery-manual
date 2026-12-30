@@ -135,21 +135,6 @@ const groups = [
   },
   {
     "section": "floorplan",
-    "heading": "写真のインポート設定",
-    "items": [
-      {
-  "file": "photo-properties-click-v2.svg",
-  "width": 650,
-  "height": 585,
-  "title": "写真のProperties",
-  "caption": "",
-  "note": "",
-  "hideCaption": true
-}
-    ]
-  },
-  {
-    "section": "floorplan",
     "heading": "縦型に切り替える",
     "items": [
       {
