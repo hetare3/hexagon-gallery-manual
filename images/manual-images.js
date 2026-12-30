@@ -197,9 +197,9 @@ const groups = [
         "note": ""
       },
       {
-        "file": "p07-03.png",
-        "width": 1246,
-        "height": 1517,
+        "file": "photo-sprite-marked.svg",
+        "width": 850,
+        "height": 1347,
         "title": "テクスチャの種類",
         "caption": "必要に応じて［Sprite (2D and UI)］を選ぶ。",
         "note": ""
