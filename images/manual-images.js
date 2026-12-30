@@ -333,7 +333,8 @@ const groups = [
         "height": 213,
         "title": "AI Usage",
         "caption": "制作の実態に合う項目を選択する。",
-        "note": ""
+        "note": "",
+        "hideCaption": true
       }
     ]
   },
