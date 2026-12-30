@@ -7,11 +7,11 @@ const groups = [
     "steps": [1, 2, 3, 4, 4],
     "items": [
       {
-        "file": "p01-02.png",
-        "width": 257,
-        "height": 68,
+        "file": "vcc-create-new-project.png",
+        "width": 1707,
+        "height": 921,
         "title": "新しいプロジェクト",
-        "caption": "VCCの［Create New Project］。",
+        "caption": "右上の赤枠［Create New Project］をクリック。",
         "note": ""
       },
       {
