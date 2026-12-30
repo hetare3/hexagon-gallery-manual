@@ -11,7 +11,7 @@ const groups = [
         "width": 1707,
         "height": 921,
         "title": "新しいプロジェクト",
-        "caption": "右上の赤枠［Create New Project］をクリック。",
+        "caption": "",
         "note": ""
       },
       {
@@ -19,7 +19,7 @@ const groups = [
         "width": 1596,
         "height": 985,
         "title": "Worldsテンプレート",
-        "caption": "左上の赤枠［Unity 2022 World Project］を選択します。",
+        "caption": "",
         "note": ""
       },
       {
@@ -522,7 +522,7 @@ for (const group of groups) {
   if(steps){
    fig.className='manual-step-image';
    cap.textContent=item.caption;
-   fig.append(cap);
+   if(item.caption)fig.append(cap);
    steps[group.steps[index]-1].append(fig);
    continue;
   }
