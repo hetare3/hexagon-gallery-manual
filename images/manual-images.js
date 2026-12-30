@@ -187,23 +187,7 @@ const groups = [
   "caption": "",
   "note": "",
   "hideCaption": true
-},
-      {
-        "file": "p07-02.png",
-        "width": 1235,
-        "height": 1424,
-        "title": "画像の最大サイズ",
-        "caption": "［Max Size］を4096に変更し［Apply］。",
-        "note": ""
-      },
-      {
-        "file": "photo-sprite-marked.svg",
-        "width": 850,
-        "height": 1347,
-        "title": "テクスチャの種類",
-        "caption": "必要に応じて［Sprite (2D and UI)］を選ぶ。",
-        "note": ""
-      }
+}
     ]
   },
   {
