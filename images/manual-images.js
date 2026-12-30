@@ -43,7 +43,7 @@ const groups = [
         "width": 1762,
         "height": 1088,
         "title": "作成中",
-        "caption": "この画面ではVCCを閉じずに待つ。",
+        "caption": "",
         "note": ""
       }
     ]
@@ -57,7 +57,7 @@ const groups = [
         "width": 1774,
         "height": 887,
         "title": "VRC Light Volumes",
-        "caption": "VRC Light Volumesの行の右端にある［＋］をクリックします。",
+        "caption": "",
         "note": ""
       },
       {
@@ -65,7 +65,7 @@ const groups = [
         "width": 1774,
         "height": 887,
         "title": "Mochie’s Unity Shaders",
-        "caption": "Mochie’s Unity Shadersの行の右端にある［＋］をクリックします。",
+        "caption": "",
         "note": ""
       },
       {
@@ -73,7 +73,7 @@ const groups = [
         "width": 1774,
         "height": 887,
         "title": "Open Project",
-        "caption": "右上の赤枠［Open Project］をクリックします。",
+        "caption": "",
         "note": ""
       },
       {
@@ -81,7 +81,7 @@ const groups = [
         "width": 1337,
         "height": 1002,
         "title": "Unityの起動中",
-        "caption": "Unityが起動するまでお待ちください。PCの環境によって時間がかかる場合があります。",
+        "caption": "",
         "note": ""
       },
       {
@@ -89,7 +89,7 @@ const groups = [
         "width": 1263,
         "height": 819,
         "title": "Unityの初期シーン",
-        "caption": "空の床と空が見えればUnityの起動完了。",
+        "caption": "",
         "note": ""
       }
     ]
@@ -103,7 +103,7 @@ const groups = [
         "width": 621,
         "height": 1022,
         "title": "ギャラリーのImport画面",
-        "caption": "ギャラリー本体のパッケージを開いたら右下の［Import］。",
+        "caption": "",
         "note": ""
       },
       {
@@ -111,7 +111,7 @@ const groups = [
         "width": 2048,
         "height": 1106,
         "title": "THORA DESIGNフォルダー",
-        "caption": "Project内の［THORA DESIGN］フォルダーをダブルクリックして開きます。",
+        "caption": "",
         "note": ""
       },
       {
@@ -119,7 +119,7 @@ const groups = [
         "width": 2048,
         "height": 1106,
         "title": "MainをHierarchyへ移動",
-        "caption": "［Main］をHierarchyの空き場所へドラッグ＆ドロップします。",
+        "caption": "",
         "note": ""
       },
       {
@@ -128,7 +128,7 @@ const groups = [
         "width": 717,
         "height": 775,
         "title": "初期シーンを外す",
-        "caption": "［VRCDefaultWorldScene］を右クリックし、［Remove Scene］をクリックします。",
+        "caption": "",
         "note": ""
       }
     ]
@@ -142,8 +142,8 @@ const groups = [
         "width": 2048,
         "height": 1485,
         "title": "外周の作品順",
-        "caption": "Photo_outsideのAから順に並んだ展示枠と進行方向。",
-        "note": "制作途中の配置案内図です。マゼンタの板は完成時の表示ではありません。",
+        "caption": "",
+        "note": "",
         "hideCaption": true
       },
       {
@@ -151,7 +151,7 @@ const groups = [
   "width": 2048,
   "height": 1427,
   "title": "外周の開始位置",
-  "caption": "外周は左下のAから時計回りにA、B、C。",
+  "caption": "",
   "note": "",
   "hideCaption": true
 },
@@ -160,7 +160,7 @@ const groups = [
   "width": 2048,
   "height": 1421,
   "title": "内周の外側",
-  "caption": "Photo_inneroutsideのAから時計回りにB、C。",
+  "caption": "",
   "note": "",
   "hideCaption": true
 },
@@ -169,7 +169,7 @@ const groups = [
   "width": 2048,
   "height": 1409,
   "title": "内周",
-  "caption": "Photo_innerのAから時計回りにB、C。",
+  "caption": "",
   "note": "",
   "hideCaption": true
 }
@@ -199,7 +199,7 @@ const groups = [
         "width": 472,
         "height": 453,
         "title": "縦と横のオブジェクト",
-        "caption": "03-Photoから目的の区画・記号を開くとtateとyokoがある。",
+        "caption": "",
         "note": ""
       },
       {
@@ -207,7 +207,7 @@ const groups = [
         "width": 410,
         "height": 87,
         "title": "横型の有効チェック",
-        "caption": "yokoの左上のチェックを外します（画像は内周Aの例）。",
+        "caption": "",
         "note": ""
       },
       {
@@ -215,7 +215,7 @@ const groups = [
         "width": 2048,
         "height": 919,
         "title": "縦型の表示",
-        "caption": "縦型の枠に切り替わったSceneの例。",
+        "caption": "",
         "note": "",
         "hideCaption": true
       },
@@ -224,7 +224,7 @@ const groups = [
         "width": 361,
         "height": 72,
         "title": "縦型の有効チェック",
-        "caption": "tateの左上のチェックを入れます（画像は内周Aの例）。",
+        "caption": "",
         "note": ""
       }
     ]
@@ -238,15 +238,15 @@ const groups = [
         "width": 459,
         "height": 114,
         "title": "額縁と写真の区別",
-        "caption": "Matblackは額縁。図のPhoto_A_yokoは差し替え前の例で、正面用の完成設定ではない。",
-        "note": "設定前の例です。正面用マテリアルは Photo_main_yoko にします。"
+        "caption": "",
+        "note": ""
       },
       {
         "file": "p11-02.png",
         "width": 2048,
         "height": 1244,
         "title": "正面用のAlbedo",
-        "caption": "Photo_main_yokoを選び、赤枠のAlbedoに写真を入れる。",
+        "caption": "",
         "note": ""
       },
       {
@@ -254,7 +254,7 @@ const groups = [
         "width": 2048,
         "height": 1050,
         "title": "正面の表示結果",
-        "caption": "正面の大きな額にSample photoが表示された例。",
+        "caption": "",
         "note": ""
       }
     ]
@@ -268,7 +268,7 @@ const groups = [
         "width": 1585,
         "height": 894,
         "title": "Lightingを開く",
-        "caption": "Window → Rendering → Lightingを選択。",
+        "caption": "",
         "note": "",
         "hideCaption": true
       },
@@ -286,7 +286,7 @@ const groups = [
         "width": 299,
         "height": 52,
         "title": "Generate Lighting",
-        "caption": "右下のボタンで設定済みの照明をベイク。",
+        "caption": "",
         "note": ""
       }
     ]
@@ -300,7 +300,7 @@ const groups = [
         "width": 420,
         "height": 610,
         "title": "SDKのControl Panel",
-        "caption": "VRChat SDK → Show Control Panel。",
+        "caption": "",
         "note": ""
       },
       {
@@ -308,7 +308,7 @@ const groups = [
         "width": 889,
         "height": 565,
         "title": "SDKへのログイン",
-        "caption": "Authentication画面。画像の両入力欄は空欄。",
+        "caption": "",
         "note": ""
       },
       {
@@ -316,7 +316,7 @@ const groups = [
         "width": 883,
         "height": 973,
         "title": "Builderの入力欄",
-        "caption": "ワールド名、サムネイル、説明、AI Usageの各欄。",
+        "caption": "",
         "note": "",
         "hideCaption": true
       },
@@ -325,7 +325,7 @@ const groups = [
         "width": 514,
         "height": 213,
         "title": "AI Usage",
-        "caption": "制作の実態に合う項目を選択する。",
+        "caption": "",
         "note": "",
         "hideCaption": true
       }
@@ -358,7 +358,7 @@ const groups = [
         "width": 652,
         "height": 236,
         "title": "衝突設定の確認",
-        "caption": "内容を読んで［Do it!］。",
+        "caption": "",
         "note": ""
       },
       {
@@ -366,7 +366,7 @@ const groups = [
         "width": 905,
         "height": 347,
         "title": "Windowsへのアップロード",
-        "caption": "対象を確認し［Build & Publish］。一般公開は別操作。",
+        "caption": "",
         "note": ""
       }
     ]
@@ -380,8 +380,8 @@ const groups = [
         "width": 889,
         "height": 302,
         "title": "ライトマップの解像度",
-        "caption": "Lightmap ResolutionとMax Lightmap Sizeの位置。写っている15・1024は入力の指定ではない。",
-        "note": "設定項目の位置を示す例です。図の数値をそのまま指定する必要はありません。"
+        "caption": "",
+        "note": ""
       }
     ]
   }
@@ -429,11 +429,11 @@ for (const group of groups) {
   if(steps){
    fig.className='manual-step-image';
    cap.textContent=item.caption;
-   if(item.caption)fig.append(cap);
+   
    steps[group.steps[index]-1].append(fig);
    continue;
   }
-  const title=document.createElement('strong');title.textContent=item.title;cap.append(title,document.createTextNode(item.caption));if(item.note){const span=document.createElement('span');span.className='figure-note';span.textContent=item.note;cap.append(span)}if(!item.hideCaption)fig.append(cap);panel.append(fig)
+  const title=document.createElement('strong');title.textContent=item.title;cap.append(title,document.createTextNode(item.caption));if(item.note){const span=document.createElement('span');span.className='figure-note';span.textContent=item.note;cap.append(span)}panel.append(fig)
  }
  if(!steps) section.insertBefore(panel,before)
 }
