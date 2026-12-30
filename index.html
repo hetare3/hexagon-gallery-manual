@@ -75,6 +75,8 @@
 <p><a href="https://redsim.github.io/vpmlisting/">VRC Light Volumes の公式配布ページ</a>で <code>Add to VCC</code> をクリックし、VCCで登録を確定します。</p>
 <h3>Mochie's Unity Shaders（Mochie Shader）</h3>
 <p><a href="https://docs.mochie.ca/">Mochie's Unity Shaders の公式配布ページ</a>を開き、ページ下部の <code>Add to VCC / ALCOM</code> をクリックします。<br>ブラウザーで確認が出たらVCCを開き、表示された配布先を確認して登録します。</p><p>こちらはギャラリーで使用するシェーダーです。</p>
+<h3>Filamented Shader（Filamented Standard）</h3>
+<p><a href="https://booth.pm/ja/items/3250389">Filamented Shader の公式配布ページ（BOOTH）</a>から、<code>Filamented_1.4_Package.zip</code> を事前にダウンロードしておいてください。</p>
 <h2>Worldsプロジェクトを作成</h2><ol><li><code>Create New Project</code> をクリック。</li><li>テンプレートは <code>Worlds</code> を選択（Avatarsではありません）。</li><li><code>Project Name</code> に任意の名前を入力し、<code>Project Location</code> で保存先を確認。</li><li><code>Create Project</code> をクリックし、作成完了を待ちます。</li></ol><h2>外部アセットの導入</h2>
 <p>VCCの <code>Projects</code> で、作成したプロジェクトの <code>Manage Project</code> を開きます。すでに管理画面が開いている場合は、そのまま進めます。<br>※このプロジェクトに両方のパッケージを導入済みの方は、手順3の<code>Open Project</code>から進めてください。<br>※画像は説明用にパッケージ一覧を省略・整理しています。表示位置は環境によって異なります。</p>
 <ol><li>パッケージ一覧で <code>VRC Light Volumes</code> の行の右端にある <code>＋</code> をクリックします。</li>
@@ -99,7 +101,7 @@ document.addEventListener('DOMContentLoaded',()=>{
 const pages=[...document.querySelectorAll('#content > section')],nav=document.getElementById('nav'),links=[...nav.querySelectorAll('a')],pager=document.getElementById('pager'),input=document.getElementById('query'),results=document.getElementById('results'),menu=document.getElementById('menu'),backdrop=document.getElementById('nav-backdrop'),outline=document.getElementById('outline-list'),outlineDetail=document.getElementById('outline-details'),chapterTrail=document.getElementById('chapter-trail'),chapterPosition=document.getElementById('chapter-position');
 const headings={
 welcome:['welcome-requirements'],
-prepare:['prepare-register-repositories','prepare-vrc-light-volumes','prepare-mochie','prepare-create-project','prepare-install-assets'],
+prepare:['prepare-register-repositories','prepare-vrc-light-volumes','prepare-mochie','prepare-filamented','prepare-create-project','prepare-install-assets'],
 import:['import-unity-package'],
 floorplan:['floorplan-area-names','floorplan-front-photo'],
 photos:['photos-import-4k','photos-assign-material','photos-switch-portrait','photos-replace-front'],
@@ -113,6 +115,7 @@ welcome:'はじめ 導入 準備 4k vcc プロジェクト zip requirements',
 'prepare-register-repositories':'VCC リポジトリ Add Repository 登録 外部アセット repository',
 'prepare-vrc-light-volumes':'VRC Light Volumes ライトボリューム ライトボリュームス Add to VCC パッケージ',
 'prepare-mochie':'Mochie Mochies シェーダー もちえ Add to VCC ALCOM repository URL',
+'prepare-filamented':'Filamented Standard Shader フィラメンテッド BOOTH ダウンロード',
 'prepare-create-project':'Create New Project Create Project Worlds プロジェクトを作成 Project Name Project Location テンプレート',
 'prepare-install-assets':'VCC Manage Project Open Project Filamented Standard Packages VRC Light Volumes ＋ インストール',
 'import-unity-package':'UnityPackage unitypackage .unitypackage Import インポート Remove Scene Hierarchy THORA DESIGN main VRCDefaultWorldScene Save',
