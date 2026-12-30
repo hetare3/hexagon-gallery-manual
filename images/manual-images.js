@@ -99,7 +99,7 @@ const groups = [
     "heading": "Hexagon_GalleryVer2.0.unitypackageをインポート",
     "items": [
       {
-        "file": "hexagon-gallery-import.png",
+        "file": "hexagon-gallery-import-20261230.png",
         "width": 621,
         "height": 1022,
         "title": "ギャラリーのImport画面",
