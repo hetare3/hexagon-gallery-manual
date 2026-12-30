@@ -261,7 +261,7 @@ const groups = [
   },
   {
     "section": "faq",
-    "heading": "ワールドの光や影が粗い",
+    "heading": "ワールド全体の光や影が粗い",
     "items": [
       {
         "file": "faq-lightmap-settings-20261231-v2.svg",
