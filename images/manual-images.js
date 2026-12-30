@@ -195,13 +195,14 @@ const groups = [
     "heading": "マテリアルに写真を割り当てる",
     "items": [
       {
-        "file": "p08-01.png",
-        "width": 2176,
-        "height": 1360,
-        "title": "外周Aの横型",
-        "caption": "展示枠と同じ名前のマテリアルを赤枠で確認。",
-        "note": "展示枠と対応マテリアルを示す図です。制作途中の表示を含みます。"
-      },
+  "file": "photo-A-select.svg",
+  "width": 2048,
+  "height": 1106,
+  "title": "キャンバスとPhoto_A_yokoの対応",
+  "caption": "",
+  "note": "",
+  "hideCaption": true
+},
       {
         "file": "p08-02.png",
         "width": 950,
