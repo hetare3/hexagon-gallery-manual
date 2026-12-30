@@ -177,7 +177,7 @@ const groups = [
   },
   {
     "section": "photos",
-    "heading": "4K画像を取り込む",
+    "heading": "写真を取り込む",
     "items": [
       {
         "file": "p07-01.png",
