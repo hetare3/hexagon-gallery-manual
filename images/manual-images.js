@@ -167,14 +167,6 @@ const groups = [
     "heading": "正面写真を差し替える",
     "items": [
       {
-        "file": "p11-01.png",
-        "width": 459,
-        "height": 114,
-        "title": "額縁と写真の区別",
-        "caption": "",
-        "note": ""
-      },
-      {
         "file": "p11-02.png",
         "width": 2048,
         "height": 1244,
