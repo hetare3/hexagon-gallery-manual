@@ -380,34 +380,6 @@ const groups = [
   },
   {
     "section": "faq",
-    "heading": "写真だけが明るすぎる",
-    "items": [
-      {
-        "file": "p15-01.png",
-        "width": 2048,
-        "height": 870,
-        "title": "明るすぎる展示の調整",
-        "caption": "該当するArea Lightを選び、RangeやIntensityを確認して再ベイク。",
-        "note": ""
-      }
-    ]
-  },
-  {
-    "section": "faq",
-    "heading": "写真が粗い",
-    "items": [
-      {
-        "file": "p16-01.png",
-        "width": 680,
-        "height": 525,
-        "title": "高解像度の選択肢",
-        "caption": "元の画像に十分な解像度がある場合の8192・16384の位置。変更は任意。",
-        "note": "解像度候補の例です。8K以上は必須ではありません。"
-      }
-    ]
-  },
-  {
-    "section": "faq",
     "heading": "光や影が粗い",
     "items": [
       {
