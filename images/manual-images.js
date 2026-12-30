@@ -123,11 +123,11 @@ const groups = [
         "note": ""
       },
       {
-        "file": "p04-03.png",
-        "width": 768,
-        "height": 619,
+        "file": "unity-remove-default-scene.svg",
+        "width": 717,
+        "height": 775,
         "title": "初期シーンを外す",
-        "caption": "VRCDefaultWorldSceneの見出しを右クリックして［Remove Scene］。",
+        "caption": "［VRCDefaultWorldScene］を右クリックし、［Remove Scene］をクリックします。",
         "note": ""
       },
       {
