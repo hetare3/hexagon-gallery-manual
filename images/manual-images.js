@@ -159,23 +159,6 @@ const groups = [
         "title": "縦と横のオブジェクト",
         "caption": "",
         "note": ""
-      },
-      {
-        "file": "p10-04.png",
-        "width": 2048,
-        "height": 919,
-        "title": "縦型の表示",
-        "caption": "",
-        "note": "",
-        "hideCaption": true
-      },
-      {
-        "file": "p10-05.png",
-        "width": 361,
-        "height": 72,
-        "title": "縦型の有効チェック",
-        "caption": "",
-        "note": ""
       }
     ]
   },
