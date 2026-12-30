@@ -163,20 +163,6 @@ const groups = [
     ]
   },
   {
-    "section": "floorplan",
-    "heading": "正面写真を差し替える",
-    "items": [
-      {
-        "file": "p11-03.png",
-        "width": 2048,
-        "height": 1050,
-        "title": "正面の表示結果",
-        "caption": "",
-        "note": ""
-      }
-    ]
-  },
-  {
     "section": "lighting",
     "heading": null,
     "items": [
