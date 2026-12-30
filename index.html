@@ -145,6 +145,8 @@ const stepMap={
 const figureByFile=new Map([...document.querySelectorAll('section figure img')].map(im=>[im.getAttribute('src').split('/').pop(),im.closest('figure')]));
 function stepList(id){const node=document.getElementById(id);if(!node)return null;if(node.tagName==='SECTION')return node.querySelector(':scope > ol');let sib=node.nextElementSibling;while(sib&&!/^H[123]$/.test(sib.tagName)){if(sib.tagName==='OL')return sib;sib=sib.nextElementSibling}return null}
 for(const [file,[id,n]] of Object.entries(stepMap)){const f=figureByFile.get(file),list=stepList(id),item=list?.children[n-1];if(f&&item){f.classList.remove('wide');f.classList.add('manual-step-image');item.append(f)}}
+const unityReadyFigure=figureByFile.get('p03-04.png');if(unityReadyFigure){const ready=document.createElement('p');ready.className='unity-ready-message';ready.textContent='Unityの起動が完了しました。';unityReadyFigure.before(ready);}
+
 const orientationFig=figureByFile.get('p10-01.png');const orientationList=stepList('photos-switch-portrait');if(orientationFig&&orientationList){const panel=orientationFig.parentElement;if(panel?.classList.contains('manual-figures')&&panel.children.length===1)orientationList.before(panel)}
 document.querySelectorAll('.manual-figures').forEach(g=>{if(!g.children.length)g.remove()});
 let activePage=0,outlineLinks=[],scrollFrame=false,searchLinks=[];
