@@ -1,4 +1,4 @@
-/* THORA DESIGN / Hetare-Ya — 手順画像。元PDF改訂3版の確認済み画像のみ。 */
+/* Hetare-ya — 手順画像。元PDF改訂3版の確認済み画像のみ。 */
 (() => {
 const groups = [
   {
@@ -314,7 +314,7 @@ function addClickHand(link) {
  link.append(icon);
 }
 const header=document.querySelector('header .inner');
-if(header){const home=document.createElement('a');home.href='/';home.className='manual-back';home.textContent='製品一覧';home.setAttribute('aria-label','THORA DESIGN / Hetare-Ya 製品マニュアル一覧へ戻る');header.insertBefore(home,header.querySelector('.search'))}
+if(header){const home=document.createElement('a');home.href='/';home.className='manual-back';home.textContent='製品一覧';home.setAttribute('aria-label','Hetare-ya 製品マニュアル一覧へ戻る');header.insertBefore(home,header.querySelector('.search'))}
 for (const group of groups) {
  const section=document.getElementById(group.section); if(!section)continue;
  let before=null, steps=null;
