@@ -167,14 +167,6 @@ const groups = [
     "heading": "正面写真を差し替える",
     "items": [
       {
-        "file": "p11-02.png",
-        "width": 2048,
-        "height": 1244,
-        "title": "正面用のAlbedo",
-        "caption": "",
-        "note": ""
-      },
-      {
         "file": "p11-03.png",
         "width": 2048,
         "height": 1050,
