@@ -180,7 +180,7 @@ const stepMap={
 
 
 'p12-01.png':['lighting',1],'lighting-settings-marked.svg':['lighting',2],'generate-lighting-click.svg':['lighting',5],
-'p13-01.png':['upload-sdk-settings',1],'p13-02.png':['upload-sdk-settings',1],'builder-prepare-content.png':['upload-sdk-settings',2],'p13-04.png':['upload-sdk-settings',3],
+'sdk-show-control-panel-click.svg':['upload-sdk-settings',1],'p13-02.png':['upload-sdk-settings',1],'builder-prepare-content.png':['upload-sdk-settings',2],'p13-04.png':['upload-sdk-settings',3],
 'setup-layers-click.svg':['upload-build-publish',1],'setup-collision-click.svg':['upload-build-publish',1],'collision-do-it-click.svg':['upload-build-publish',1],'build-publish-click.svg':['upload-build-publish',3]};
 const figureByFile=new Map([...document.querySelectorAll('section figure img')].map(im=>[im.getAttribute('src').split('/').pop(),im.closest('figure')]));
 function stepList(id){const node=document.getElementById(id);if(!node)return null;if(node.tagName==='SECTION')return node.querySelector(':scope > ol');let sib=node.nextElementSibling;while(sib&&!/^H[123]$/.test(sib.tagName)){if(sib.tagName==='OL')return sib;sib=sib.nextElementSibling}return null}
@@ -237,4 +237,4 @@ close.addEventListener('click',()=>dialog.close());dialog.addEventListener('clic
 render(false);
 });
 })();
-</script><script src="images/manual-images.js?v=20261231-0110" defer></script></body></html>
+</script><script src="images/manual-images.js?v=20261231-0113" defer></script></body></html>

@@ -199,9 +199,9 @@ const groups = [
     "heading": "SDKを開いて入力",
     "items": [
       {
-        "file": "p13-01.png",
-        "width": 420,
-        "height": 610,
+        "file": "sdk-show-control-panel-click.svg",
+        "width": 2048,
+        "height": 1106,
         "title": "SDKのControl Panel",
         "caption": "",
         "note": ""
