@@ -4,16 +4,8 @@ const groups = [
   {
     "section": "prepare",
     "heading": "Worldsプロジェクトを作成",
-    "steps": [1, 2, 3, 4, 5, 5],
+    "steps": [1, 2, 3, 4, 4],
     "items": [
-      {
-        "file": "p01-01.png",
-        "width": 308,
-        "height": 40,
-        "title": "VCCの起動",
-        "caption": "スタートメニューの VRChat Creator Companion を開く。",
-        "note": ""
-      },
       {
         "file": "p01-02.png",
         "width": 257,
