@@ -53,19 +53,19 @@ const groups = [
     "heading": "外部アセットの導入",
     "items": [
       {
-        "file": "p03-01.png",
-        "width": 347,
-        "height": 41,
+        "file": "vcc-light-volumes-add.png",
+        "width": 1203,
+        "height": 1307,
         "title": "VRC Light Volumes",
-        "caption": "VCCで追加するパッケージ名。",
+        "caption": "VRC Light Volumesの行の右端にある［＋］をクリックします。",
         "note": ""
       },
       {
-        "file": "p03-02.png",
-        "width": 253,
-        "height": 41,
-        "title": "追加ボタン",
-        "caption": "VRC Light Volumesと同じ行の［＋］。",
+        "file": "vcc-mochie-add.png",
+        "width": 1203,
+        "height": 1307,
+        "title": "Mochie’s Unity Shaders",
+        "caption": "Mochie’s Unity Shadersの行の右端にある［＋］をクリックします。",
         "note": ""
       },
       {
