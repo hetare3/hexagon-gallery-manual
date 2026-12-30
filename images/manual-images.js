@@ -135,7 +135,7 @@ const groups = [
   },
   {
     "section": "floorplan",
-    "heading": "写真の設定をする",
+    "heading": "写真のインポート設定",
     "items": [
       {
   "file": "photo-properties-click.svg",
