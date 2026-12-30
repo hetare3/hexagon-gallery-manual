@@ -107,8 +107,8 @@ const groups = [
         "note": ""
       },
       {
-        "file": "unity-thora-design-folder.png",
-        "width": 2048,
+        "file": "unity-hetare-ya-folder-click.svg",
+        "width": 2210,
         "height": 1106,
         "title": "Hetare-yaフォルダー",
         "caption": "",
