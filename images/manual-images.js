@@ -324,7 +324,8 @@ const groups = [
         "height": 973,
         "title": "Builderの入力欄",
         "caption": "ワールド名、サムネイル、説明、AI Usageの各欄。",
-        "note": ""
+        "note": "",
+        "hideCaption": true
       },
       {
         "file": "p13-04.png",
