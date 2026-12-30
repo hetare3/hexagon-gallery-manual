@@ -135,7 +135,7 @@ const groups = [
   },
   {
     "section": "floorplan",
-    "heading": "エリアの名前",
+    "heading": "各エリアについて",
     "items": [
       {
         "file": "p05-01.png",
