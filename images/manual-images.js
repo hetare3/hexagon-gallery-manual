@@ -115,11 +115,11 @@ const groups = [
         "note": ""
       },
       {
-        "file": "p04-02.png",
-        "width": 1863,
-        "height": 1529,
-        "title": "mainシーンの場所",
-        "caption": "ProjectのAssets → THORA DESIGNにある［main］をHierarchyへ。",
+        "file": "unity-main-drag-and-drop.svg",
+        "width": 2048,
+        "height": 1106,
+        "title": "MainをHierarchyへ移動",
+        "caption": "［Main］をHierarchyの空き場所へドラッグ＆ドロップします。",
         "note": ""
       },
       {
