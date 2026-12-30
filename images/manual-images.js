@@ -23,17 +23,17 @@ const groups = [
         "note": ""
       },
       {
-        "file": "vcc-project-name.png",
-        "width": 2170,
-        "height": 725,
+        "file": "vcc-project-name-overview.png",
+        "width": 1596,
+        "height": 985,
         "title": "プロジェクト名",
         "caption": "赤枠［Project Name］に任意のプロジェクト名を入力します。",
         "note": ""
       },
       {
-        "file": "vcc-create-project.png",
-        "width": 2172,
-        "height": 724,
+        "file": "vcc-create-project-overview.png",
+        "width": 1597,
+        "height": 985,
         "title": "Create Project ボタン",
         "caption": "赤枠［Create Project］をクリックします。",
         "note": ""
@@ -74,6 +74,14 @@ const groups = [
         "height": 68,
         "title": "Open Project",
         "caption": "VCC右上からUnityを開く。",
+        "note": ""
+      },
+      {
+        "file": "unity-project-loading.png",
+        "width": 1337,
+        "height": 1002,
+        "title": "Unityの起動中",
+        "caption": "Unityが起動するまでお待ちください。PCの環境によって時間がかかる場合があります。",
         "note": ""
       },
       {
