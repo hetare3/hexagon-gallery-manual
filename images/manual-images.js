@@ -221,7 +221,7 @@ const groups = [
   },
   {
     "section": "upload",
-    "heading": "ビルドと送信",
+    "heading": "Alerts解除",
     "items": [
       {
   "file": "setup-layers-click.svg",
