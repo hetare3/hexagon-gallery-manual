@@ -180,13 +180,14 @@ const groups = [
     "heading": "写真の設定をする",
     "items": [
       {
-        "file": "p07-01.png",
-        "width": 316,
-        "height": 602,
-        "title": "写真のProperties",
-        "caption": "Projectで写真を右クリックし、メニュー下端の［Properties...］。",
-        "note": ""
-      },
+  "file": "photo-properties-click.svg",
+  "width": 316,
+  "height": 620,
+  "title": "写真のProperties",
+  "caption": "",
+  "note": "",
+  "hideCaption": true
+},
       {
         "file": "p07-02.png",
         "width": 1235,
