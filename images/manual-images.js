@@ -129,14 +129,6 @@ const groups = [
         "title": "初期シーンを外す",
         "caption": "［VRCDefaultWorldScene］を右クリックし、［Remove Scene］をクリックします。",
         "note": ""
-      },
-      {
-        "file": "p04-04.png",
-        "width": 661,
-        "height": 278,
-        "title": "保存確認",
-        "caption": "確認が出たら［Save］。mainシーンの削除ではない。",
-        "note": ""
       }
     ]
   },
