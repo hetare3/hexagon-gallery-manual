@@ -216,7 +216,8 @@ const groups = [
         "height": 919,
         "title": "縦型の表示",
         "caption": "縦型の枠に切り替わったSceneの例。",
-        "note": ""
+        "note": "",
+        "hideCaption": true
       },
       {
         "file": "p10-05.png",
