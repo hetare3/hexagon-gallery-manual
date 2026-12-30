@@ -115,7 +115,7 @@ const groups = [
         "note": ""
       },
       {
-        "file": "unity-main-drag-and-drop.svg",
+        "file": "unity-main-drag-and-drop-hetare-ya.svg",
         "width": 2048,
         "height": 1106,
         "title": "MainをHierarchyへ移動",
