@@ -15,11 +15,11 @@ const groups = [
         "note": ""
       },
       {
-        "file": "p02-01.png",
-        "width": 726,
-        "height": 343,
+        "file": "vcc-worlds-2022.png",
+        "width": 1596,
+        "height": 985,
         "title": "Worldsテンプレート",
-        "caption": "［Unity 2022 World Project］のカードを選ぶ。",
+        "caption": "左上の赤枠［Unity 2022 World Project］を選択します。",
         "note": ""
       },
       {
