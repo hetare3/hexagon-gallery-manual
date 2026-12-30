@@ -143,7 +143,8 @@ const groups = [
         "height": 1485,
         "title": "外周の作品順",
         "caption": "Photo_outsideのAから順に並んだ展示枠と進行方向。",
-        "note": "制作途中の配置案内図です。マゼンタの板は完成時の表示ではありません。"
+        "note": "制作途中の配置案内図です。マゼンタの板は完成時の表示ではありません。",
+        "hideCaption": true
       },
       {
         "file": "p05-02.png",
