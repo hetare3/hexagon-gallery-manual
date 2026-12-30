@@ -50,7 +50,7 @@ const groups = [
   },
   {
     "section": "prepare",
-    "heading": "外部アセットの導入",
+    "heading": "Projectに外部アセットの導入",
     "items": [
       {
         "file": "vcc-light-volumes-compact.png",
