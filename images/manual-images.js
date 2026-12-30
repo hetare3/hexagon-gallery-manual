@@ -361,7 +361,7 @@ const groups = [
   "hideCaption": true
 },
       {
-        "file": "p14-03.png",
+        "file": "collision-do-it-click.svg",
         "width": 652,
         "height": 236,
         "title": "衝突設定の確認",
@@ -369,7 +369,7 @@ const groups = [
         "note": ""
       },
       {
-        "file": "p14-04.png",
+        "file": "build-publish-click.svg",
         "width": 905,
         "height": 347,
         "title": "Windowsへのアップロード",
