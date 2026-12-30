@@ -138,7 +138,7 @@ const groups = [
     "heading": "縦型に切り替える",
     "items": [
       {
-        "file": "portrait-hierarchy-expand-click.svg",
+        "file": "portrait-hierarchy-expand-click-v2.svg",
         "width": 556,
         "height": 665,
         "title": "縦と横のオブジェクト",
