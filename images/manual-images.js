@@ -319,9 +319,9 @@ const groups = [
         "note": ""
       },
       {
-        "file": "p13-03.png",
-        "width": 861,
-        "height": 741,
+        "file": "builder-prepare-content.png",
+        "width": 883,
+        "height": 973,
         "title": "Builderの入力欄",
         "caption": "ワールド名、サムネイル、説明、AI Usageの各欄。",
         "note": ""
