@@ -161,14 +161,6 @@ const groups = [
         "note": ""
       },
       {
-        "file": "p10-03.png",
-        "width": 410,
-        "height": 87,
-        "title": "横型の有効チェック",
-        "caption": "",
-        "note": ""
-      },
-      {
         "file": "p10-04.png",
         "width": 2048,
         "height": 919,
