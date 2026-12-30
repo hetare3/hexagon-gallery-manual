@@ -147,29 +147,32 @@ const groups = [
         "hideCaption": true
       },
       {
-        "file": "p05-02.png",
-        "width": 2048,
-        "height": 1122,
-        "title": "外周の開始位置",
-        "caption": "外周は図の左下から時計回りにA、B、C。",
-        "note": "制作途中の配置案内図です。マゼンタの板は完成時の表示ではありません。"
-      },
+  "file": "outside-guide.svg",
+  "width": 2048,
+  "height": 1427,
+  "title": "外周の開始位置",
+  "caption": "外周は左下のAから時計回りにA、B、C。",
+  "note": "",
+  "hideCaption": true
+},
       {
-        "file": "p06-01.png",
-        "width": 2048,
-        "height": 1136,
-        "title": "内周の外側",
-        "caption": "Photo_inneroutsideの開始位置Aと時計回りの進行方向。",
-        "note": "制作途中の配置案内図です。"
-      },
+  "file": "inneroutside-guide.svg",
+  "width": 2048,
+  "height": 1421,
+  "title": "内周の外側",
+  "caption": "Photo_inneroutsideのAから時計回りにB、C。",
+  "note": "",
+  "hideCaption": true
+},
       {
-        "file": "p06-02.png",
-        "width": 2048,
-        "height": 1101,
-        "title": "内周",
-        "caption": "Photo_innerの開始位置Aと時計回りの進行方向。",
-        "note": "制作途中の配置案内図です。"
-      }
+  "file": "inner-guide.svg",
+  "width": 2048,
+  "height": 1409,
+  "title": "内周",
+  "caption": "Photo_innerのAから時計回りにB、C。",
+  "note": "",
+  "hideCaption": true
+}
     ]
   },
   {
