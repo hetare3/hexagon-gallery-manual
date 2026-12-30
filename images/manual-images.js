@@ -276,7 +276,8 @@ const groups = [
         "height": 894,
         "title": "Lightingを開く",
         "caption": "Window → Rendering → Lightingを選択。",
-        "note": ""
+        "note": "",
+        "hideCaption": true
       },
       {
         "file": "p12-02.png",
