@@ -195,24 +195,6 @@ const groups = [
     "heading": "マテリアルに写真を割り当てる",
     "items": [
       {
-  "file": "photo-A-select.svg",
-  "width": 2048,
-  "height": 1106,
-  "title": "キャンバスとPhoto_A_yokoの対応",
-  "caption": "",
-  "note": "",
-  "hideCaption": true
-},
-{
-  "file": "material-inspector-click.svg",
-  "width": 848,
-  "height": 1522,
-  "title": "Materials欄のPhoto_A_yoko",
-  "caption": "",
-  "note": "",
-  "hideCaption": true
-},
-      {
         "file": "p08-02.png",
         "width": 950,
         "height": 1328,
