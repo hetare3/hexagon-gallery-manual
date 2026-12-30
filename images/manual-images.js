@@ -147,15 +147,6 @@ const groups = [
         "hideCaption": true
       },
       {
-  "file": "outside-guide.svg",
-  "width": 2048,
-  "height": 1427,
-  "title": "外周の開始位置",
-  "caption": "",
-  "note": "",
-  "hideCaption": true
-},
-      {
   "file": "inneroutside-guide.svg",
   "width": 2048,
   "height": 1421,
