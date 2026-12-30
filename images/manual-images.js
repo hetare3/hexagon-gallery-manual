@@ -138,9 +138,9 @@ const groups = [
     "heading": "縦型に切り替える",
     "items": [
       {
-        "file": "p10-01.png",
-        "width": 472,
-        "height": 453,
+        "file": "portrait-hierarchy-expand-click.svg",
+        "width": 556,
+        "height": 665,
         "title": "縦と横のオブジェクト",
         "caption": "",
         "note": ""
