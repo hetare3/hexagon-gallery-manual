@@ -134,7 +134,7 @@ const groups = [
     ]
   },
   {
-    "section": "photos",
+    "section": "floorplan",
     "heading": "写真の設定をする",
     "items": [
       {
@@ -149,7 +149,7 @@ const groups = [
     ]
   },
   {
-    "section": "photos",
+    "section": "floorplan",
     "heading": "縦型に切り替える",
     "items": [
       {
@@ -188,7 +188,7 @@ const groups = [
     ]
   },
   {
-    "section": "photos",
+    "section": "floorplan",
     "heading": "正面写真を差し替える",
     "items": [
       {
