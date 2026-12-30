@@ -27,7 +27,7 @@ const groups = [
         "width": 1596,
         "height": 985,
         "title": "プロジェクト名",
-        "caption": "赤枠［Project Name］に任意のプロジェクト名を入力します。",
+        "caption": "",
         "note": ""
       },
       {
