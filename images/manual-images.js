@@ -23,26 +23,25 @@ const groups = [
         "note": ""
       },
       {
-        "file": "p02-02.png",
-        "width": 740,
-        "height": 172,
+        "file": "vcc-project-name.png",
+        "width": 2170,
+        "height": 725,
         "title": "プロジェクト名",
-        "caption": "［Project Name］の入力例。",
+        "caption": "赤枠［Project Name］に任意のプロジェクト名を入力します。",
         "note": ""
       },
       {
-        "file": "p02-02b.png",
-        "clickTarget": true,
-        "width": 459,
-        "height": 99,
+        "file": "vcc-create-project.png",
+        "width": 2172,
+        "height": 724,
         "title": "Create Project ボタン",
-        "caption": "VCCの画面で、手のマークが指す［Create Project］をクリックします。",
+        "caption": "赤枠［Create Project］をクリックします。",
         "note": ""
       },
       {
-        "file": "p02-03.png",
-        "width": 918,
-        "height": 249,
+        "file": "vcc-creating-project.png",
+        "width": 1762,
+        "height": 1088,
         "title": "作成中",
         "caption": "この画面ではVCCを閉じずに待つ。",
         "note": ""
