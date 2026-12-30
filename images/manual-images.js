@@ -185,9 +185,9 @@ const groups = [
   "hideCaption": true
 },
       {
-        "file": "p12-03.png",
+        "file": "generate-lighting-click.svg",
         "width": 299,
-        "height": 52,
+        "height": 68,
         "title": "Generate Lighting",
         "caption": "",
         "note": ""
