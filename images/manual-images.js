@@ -110,7 +110,7 @@ const groups = [
         "file": "unity-thora-design-folder.png",
         "width": 2048,
         "height": 1106,
-        "title": "THORA DESIGNフォルダー",
+        "title": "Hetare-yaフォルダー",
         "caption": "",
         "note": ""
       },
