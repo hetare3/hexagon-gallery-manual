@@ -192,44 +192,6 @@ const groups = [
   },
   {
     "section": "photos",
-    "heading": "マテリアルに写真を割り当てる",
-    "items": [
-      {
-        "file": "p08-02.png",
-        "width": 950,
-        "height": 1328,
-        "title": "マテリアルのProperties",
-        "caption": "Photo_A_yokoを右クリックして［Properties...］。",
-        "note": ""
-      },
-      {
-        "file": "p09-01.png",
-        "width": 2048,
-        "height": 1201,
-        "title": "Albedoへドラッグ",
-        "caption": "展示する画像を［Main Maps］の［Albedo］左にドラッグ。",
-        "note": ""
-      },
-      {
-        "file": "p09-02.png",
-        "width": 2048,
-        "height": 1168,
-        "title": "横型の表示結果",
-        "caption": "選んだ枠にSample photoが表示された例。",
-        "note": ""
-      },
-      {
-        "file": "p09-03.png",
-        "width": 353,
-        "height": 88,
-        "title": "Albedoの画像枠",
-        "caption": "色の欄ではなく、赤枠の小さなテクスチャ欄がドロップ先。",
-        "note": ""
-      }
-    ]
-  },
-  {
-    "section": "photos",
     "heading": "縦型に切り替える（内周A）",
     "items": [
       {
