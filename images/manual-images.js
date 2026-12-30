@@ -69,11 +69,11 @@ const groups = [
         "note": ""
       },
       {
-        "file": "p03-03.png",
-        "width": 248,
-        "height": 68,
+        "file": "vcc-open-project-compact.png",
+        "width": 1774,
+        "height": 887,
         "title": "Open Project",
-        "caption": "VCC右上からUnityを開く。",
+        "caption": "右上の赤枠［Open Project］をクリックします。",
         "note": ""
       },
       {
