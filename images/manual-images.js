@@ -343,21 +343,23 @@ const groups = [
     "heading": "ビルドと送信",
     "items": [
       {
-        "file": "p14-01.png",
-        "width": 880,
-        "height": 294,
-        "title": "Layersの警告",
-        "caption": "表示された場合のみ［Setup Layers for VRChat］。",
-        "note": ""
-      },
+  "file": "setup-layers-click.svg",
+  "width": 880,
+  "height": 294,
+  "title": "Setup Layers for VRChat",
+  "caption": "",
+  "note": "",
+  "hideCaption": true
+},
       {
-        "file": "p14-02.png",
-        "width": 876,
-        "height": 321,
-        "title": "Collision Matrixの警告",
-        "caption": "表示された場合のみ［Setup Collision Matrix］。",
-        "note": ""
-      },
+  "file": "setup-collision-click.svg",
+  "width": 876,
+  "height": 321,
+  "title": "Setup Collision Matrix",
+  "caption": "",
+  "note": "",
+  "hideCaption": true
+},
       {
         "file": "p14-03.png",
         "width": 652,

@@ -182,7 +182,7 @@ const stepMap={
 'p11-01.png':['photos-replace-front',1],'p11-02.png':['photos-replace-front',3],'p11-03.png':['photos-replace-front',3],
 'p12-01.png':['lighting',1],'lighting-settings-marked.svg':['lighting',2],'p12-03.png':['lighting',5],
 'p13-01.png':['upload-sdk-settings',1],'p13-02.png':['upload-sdk-settings',1],'builder-prepare-content.png':['upload-sdk-settings',2],'p13-04.png':['upload-sdk-settings',3],
-'p14-01.png':['upload-build-publish',1],'p14-02.png':['upload-build-publish',1],'p14-03.png':['upload-build-publish',1],'p14-04.png':['upload-build-publish',3]};
+'setup-layers-click.svg':['upload-build-publish',1],'setup-collision-click.svg':['upload-build-publish',1],'p14-03.png':['upload-build-publish',1],'p14-04.png':['upload-build-publish',3]};
 const figureByFile=new Map([...document.querySelectorAll('section figure img')].map(im=>[im.getAttribute('src').split('/').pop(),im.closest('figure')]));
 function stepList(id){const node=document.getElementById(id);if(!node)return null;if(node.tagName==='SECTION')return node.querySelector(':scope > ol');let sib=node.nextElementSibling;while(sib&&!/^H[123]$/.test(sib.tagName)){if(sib.tagName==='OL')return sib;sib=sib.nextElementSibling}return null}
 for(const [file,[id,n]] of Object.entries(stepMap)){const f=figureByFile.get(file),list=stepList(id),item=list?.children[n-1];if(f&&item){f.classList.remove('wide');f.classList.add('manual-step-image');item.append(f)}}
@@ -238,4 +238,4 @@ close.addEventListener('click',()=>dialog.close());dialog.addEventListener('clic
 render(false);
 });
 })();
-</script><script src="images/manual-images.js?v=20261230-2204" defer></script></body></html>
+</script><script src="images/manual-images.js?v=20261230-2205" defer></script></body></html>
