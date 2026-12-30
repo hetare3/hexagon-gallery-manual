@@ -124,6 +124,7 @@ const groups = [
       },
       {
         "file": "unity-remove-default-scene.svg",
+        "hideCaption": true,
         "width": 717,
         "height": 775,
         "title": "初期シーンを外す",
@@ -518,7 +519,7 @@ for (const group of groups) {
    steps[group.steps[index]-1].append(fig);
    continue;
   }
-  const title=document.createElement('strong');title.textContent=item.title;cap.append(title,document.createTextNode(item.caption));if(item.note){const span=document.createElement('span');span.className='figure-note';span.textContent=item.note;cap.append(span)}fig.append(cap);panel.append(fig)
+  const title=document.createElement('strong');title.textContent=item.title;cap.append(title,document.createTextNode(item.caption));if(item.note){const span=document.createElement('span');span.className='figure-note';span.textContent=item.note;cap.append(span)}if(!item.hideCaption)fig.append(cap);panel.append(fig)
  }
  if(!steps) section.insertBefore(panel,before)
 }
