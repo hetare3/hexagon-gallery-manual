@@ -280,13 +280,14 @@ const groups = [
         "hideCaption": true
       },
       {
-        "file": "p12-02.png",
-        "width": 1018,
-        "height": 1478,
-        "title": "Lighting設定",
-        "caption": "Sceneタブ内のLightmapper等を確認。画面の値は例。",
-        "note": "設定項目の場所を示す例です。表示数値は必須条件ではありません。Realtime GIは不要ならOFF。"
-      },
+  "file": "lighting-settings-marked.svg",
+  "width": 1018,
+  "height": 1478,
+  "title": "Lighting設定の項目",
+  "caption": "",
+  "note": "",
+  "hideCaption": true
+},
       {
         "file": "p12-03.png",
         "width": 299,
